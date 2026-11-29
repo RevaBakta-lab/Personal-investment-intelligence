@@ -1,0 +1,8 @@
+# Phase 1 hanya memakai streamlit dan python-dotenv.
+# Library lain sudah dicantumkan untuk fase berikutnya.
+streamlit>=1.40
+python-dotenv>=1.0
+pandas>=2.2
+numpy>=1.26
+plotly>=5.24
+yfinance>=0.2.50

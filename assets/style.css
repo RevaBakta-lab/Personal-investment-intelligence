@@ -1,0 +1,13 @@
+/* Tema tambahan di atas .streamlit/config.toml */
+#MainMenu, footer { visibility: hidden; }
+.block-container { padding-top: 2rem; max-width: 1280px; }
+[data-testid="stMetric"] {
+    background: #111a2b; border: 1px solid #1f2b42;
+    border-radius: 8px; padding: 14px 16px;
+}
+[data-testid="stMetricLabel"] { color: #94a3b8; }
+[data-testid="stSidebar"] { border-right: 1px solid #1f2b42; }
+.profit { color: #10b981; }
+.loss { color: #ef4444; }
+.brand { font-size: 1.1rem; font-weight: 700; color: #10b981; margin-bottom: .25rem; }
+.muted { color: #94a3b8; font-size: .85rem; }
